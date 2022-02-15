@@ -12,6 +12,9 @@ Noi ne propunem sa utilizam niste solutii software  foarte  ingenioase si care v
 -	Ce arhitectură de proiect urmăriți (în linii mari)?
 In linii mari vom utiliza urmatoarea arhitectura:
 
+![image](https://user-images.githubusercontent.com/98522874/154013027-b28417e8-1b08-45b5-bc33-79ba64e4b4ad.png)
+
+
 -	Care sunt responsabilitățile macro în cadrul echipei?
 -	Project Manager / Manager-ul Proiectului
 -	responsabil de succesul/eșecul proiectului
